@@ -46,3 +46,9 @@ Enter your url...
 
 ### 4. Start writing your blog posts
 
+```
+rake new_post
+```
+
+> Enter a title for your post:
+
