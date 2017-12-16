@@ -7,7 +7,7 @@ git checkout source
 mkdir _deploy
 cd _deploy
 git init
-git remote add origin git@github.com:username/username.github.com.git
+git remote add origin git@github.com:geek-is-stupid/geek-is-stupid.github.io.git
 git pull origin master
 cd ..
 ```
