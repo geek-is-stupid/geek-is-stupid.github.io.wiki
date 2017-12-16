@@ -1,6 +1,20 @@
 ### 1. Install `octopress`:
 
-If repository is already existed follow up this: https://github.com/geek-is-stupid/geek-is-stupid.github.io/wiki/Contribute, otherwise you need to clone from octopress
+If repository is already existed follow up this: https://github.com/geek-is-stupid/geek-is-stupid.github.io/wiki/Contribute:
+
+```
+git clone git@github.com:geek-is-stupid/geek-is-stupid.github.io.git
+cd geek-is-stupid.github.io
+git checkout source
+mkdir _deploy
+cd _deploy
+git init
+git remote add origin git@github.com:geek-is-stupid/geek-is-stupid.github.io.git
+git pull origin master
+cd ..
+```
+
+Otherwise you need to clone from octopress
 
 ```
 git clone git://github.com/imathis/octopress.git
