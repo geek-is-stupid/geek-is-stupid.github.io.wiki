@@ -29,6 +29,7 @@ bundle install
 
 ### 2. Install `rake` to install theme:
 
+If your repository is already existed then skip this step:
 ```
 rake install
 ```
