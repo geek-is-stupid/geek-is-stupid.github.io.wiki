@@ -54,7 +54,7 @@ Verify result:
 rake setup_github_pages
 ```
 
-It will show you a statement to enter the link to your page, here I have git@github.com:geek-is-stupid/geek-is-stupid.github.io.git:
+It will show you a statement to enter the link to your page, here I have `git@github.com:geek-is-stupid/geek-is-stupid.github.io.git`:
 
 > Enter the read/write url for your repository
 >
