@@ -47,7 +47,7 @@ Enter your url...
 If your repository is already existed, let's make a pull:
 
 ```
-git pull
+git pull --rebase
 ```
 
 ### 4. Create new blog post
