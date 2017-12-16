@@ -1,7 +1,13 @@
 ### 1. Install `octopress`:
 
+If repository is already existed follow up this: https://github.com/geek-is-stupid/geek-is-stupid.github.io/wiki/Contribute, otherwise you need to clone from octopress
+
 ```
-git clone git://github.com/imathis/octopress.git octopress
+git clone git://github.com/imathis/octopress.git
+```
+
+Setup:
+```
 cd octopress
 sudo gem install bundler 
 bundle install
